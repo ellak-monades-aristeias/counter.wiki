@@ -4,3 +4,4 @@ Welcome to the counter wiki!
 * [ΠΛΕΟΝΕΚΤΗΜΑΤΑ](https://github.com/ellak-monades-aristeias/counter/wiki/%CE%A0%CE%BB%CE%B5%CE%BF%CE%BD%CE%B5%CE%BA%CF%84%CE%AE%CE%BC%CE%B1%CF%84%CE%B1)
 * [ΠΕΡΙΓΡΑΦΗ ΕΦΑΡΜΟΓΗΣ](https://github.com/ellak-monades-aristeias/counter/wiki/%CE%A0%CE%B5%CF%81%CE%B9%CE%B3%CF%81%CE%B1%CF%86%CE%AE-%CE%B5%CF%86%CE%B1%CF%81%CE%BC%CE%BF%CE%B3%CE%AE%CF%82)
 * [ΛΕΙΤΟΥΡΓΙΑ](https://github.com/ellak-monades-aristeias/counter/wiki/%CE%9B%CE%B5%CE%B9%CF%84%CE%BF%CF%85%CF%81%CE%B3%CE%AF%CE%B5%CF%82)
+* [ΣΕ ΠΟΙΟΥΣ ΑΠΕΥΘΥΝΕΤΑΙ](https://github.com/ellak-monades-aristeias/counter/wiki/%CE%9B%CE%B5%CE%B9%CF%84%CE%BF%CF%85%CF%81%CE%B3%CE%AF%CE%B5%CF%82)https://github.com/ellak-monades-aristeias/counter/wiki/%CE%A3%CE%B5-%CF%80%CE%BF%CE%B9%CE%BF%CF%8D%CF%82-%CE%B1%CF%80%CE%B5%CF%85%CE%B8%CF%8D%CE%BD%CE%B5%CF%84%CE%B1%CE%B9-%CE%B7-%CE%B5%CF%86%CE%B1%CF%81%CE%BC%CE%BF%CE%B3%CE%AE
